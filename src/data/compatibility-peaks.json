@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "throughCommit": "09dd15c46ba74c8c3928e2e5141ef94dff8966f9",
+  "throughCommit": "2a9749dc0a7b59a23bab1afe25d1f2feb671c402",
   "games": {
     "PPSA01284": {
       "windows": {
@@ -199,6 +199,17 @@
         "testedDate": "2026-11-16",
         "testedVersion": "0.3.0 d45b086",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/4c0bd6e59e17a42b488d8d131e08fac826d5d9ce/src/content/compat/assassin-s-creed-valhalla-windows.md"
+      }
+    },
+    "PPSA01494": {
+      "windows": {
+        "slug": "borderlands-4-windows",
+        "titleId": "PPSA01494",
+        "os": "windows",
+        "status": "logo",
+        "testedDate": "2026-11-26",
+        "testedVersion": "v0.1.5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/e2344765cc413b32f629cd761d5e6385281c08fb/src/content/compat/borderlands-4-windows.md"
       }
     },
     "PPSA01502": {
@@ -1012,6 +1023,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/bc2a38deb4bb309f04d1083f26d07122d8e9c81e/src/content/compat/fifa-22-windows.md"
       }
     },
+    "PPSA03268": {
+      "windows": {
+        "slug": "disco-elysium-windows",
+        "titleId": "PPSA03329",
+        "os": "windows",
+        "status": "doesnt-boot",
+        "testedDate": "2026-11-26",
+        "testedVersion": "93cce66",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/906731cd16cf02fd90694b59c70d3b4263b8bb38/src/content/compat/disco-elysium-windows.md"
+      }
+    },
     "PPSA03273": {
       "windows": {
         "slug": "unbound-worlds-apart-windows",
@@ -1685,13 +1707,13 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f84478fddc8c31994b05b477c6c7c1a58eae4e22/src/content/compat/resident-evil-2-linux.md"
       },
       "windows": {
-        "slug": "resident-evil-2-windows",
+        "slug": "resident-evil-2-remake-windows",
         "titleId": "PPSA04288",
         "os": "windows",
         "status": "in-game",
-        "testedDate": "2026-11-20",
-        "testedVersion": "KytyPS5-2026-11-20-a1fc5ae",
-        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/13aedd245dd05dc55b2d95060e64d49395389382/src/content/compat/resident-evil-2-windows.md"
+        "testedDate": "2026-11-27",
+        "testedVersion": "KytyPS5-2026-11-26-61db2f8",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/d1605e88b6b3685f1b72801c3aba7606dfe4d911/src/content/compat/resident-evil-2-remake-windows.md"
       }
     },
     "PPSA04334": {
@@ -2061,9 +2083,9 @@
         "titleId": "PPSA07426",
         "os": "windows",
         "status": "in-game",
-        "testedDate": "2026-08-27",
-        "testedVersion": "KytyPS5-2026-08-27-cc5c0ec",
-        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/2002cf878cbb0517c6269ef31360f4ef5b1b0459/src/content/compat/hello-neighbor-2-windows.md"
+        "testedDate": "2026-11-27",
+        "testedVersion": "KytyPS5-2026-11-26-61db2f8",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/2a9749dc0a7b59a23bab1afe25d1f2feb671c402/src/content/compat/hello-neighbor-2-windows.md"
       }
     },
     "PPSA05659": {
@@ -2141,6 +2163,17 @@
         "testedDate": "2026-08-07",
         "testedVersion": "Build 79edf4",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/424e4acf41cc0b93b2d770e879c4107efe60a299/src/content/compat/cygni-all-guns-blazing-windows.md"
+      }
+    },
+    "PPSA06081": {
+      "windows": {
+        "slug": "totally-accurate-battle-simulator-tabs-windows",
+        "titleId": "PPSA06081",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-11-26",
+        "testedVersion": "KytyPS5-2026-11-21-39936ff",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f29d418b0abeb06e8506a04d8de05277c0f9c918/src/content/compat/totally-accurate-battle-simulator-tabs-windows.md"
       }
     },
     "PPSA06084": {
@@ -2559,6 +2592,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/7b557cc947c6d050b1ae76307683668f189b99dc/src/content/compat/star-wars-jedi-survivor-windows.md"
       }
     },
+    "PPSA07809": {
+      "windows": {
+        "slug": "crisis-core-final-fantasy-vii-reunion-windows",
+        "titleId": "PPSA07809",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-11-25",
+        "testedVersion": "3057d08",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/15c17639564ad93c8cfa953f80557457cd0b0497/src/content/compat/crisis-core-final-fantasy-vii-reunion-windows.md"
+      }
+    },
     "PPSA07817": {
       "windows": {
         "slug": "shadow-warrior-3-windows",
@@ -2623,6 +2667,17 @@
         "testedDate": "2026-08-28",
         "testedVersion": "KytyPS5-2026-08-28-c52bf45",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/2b9a2292312a87d3c40ea974a92d9baf6b22aa93/src/content/compat/asterix-obelix-xxl-romastered-windows.md"
+      }
+    },
+    "PPSA08193": {
+      "windows": {
+        "slug": "asterigos-curse-of-the-stars-windows",
+        "titleId": "PPSA08194",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-11-16",
+        "testedVersion": "0.3.0 1e87171",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/dea310b49fd5df72b83347dc28bc3d0cf1e4ea6e/src/content/compat/asterigos-curse-of-the-stars-windows.md"
       }
     },
     "PPSA08240": {
@@ -4431,6 +4486,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f83465bfe8209d7aec193503b96e1f8f0e9e2577/src/content/compat/inazuma-eleven-victory-road-windows.md"
       }
     },
+    "PPSA22298": {
+      "windows": {
+        "slug": "bleak-faith-forsaken-windows",
+        "titleId": "PPSA22299",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-11-17",
+        "testedVersion": "0.3.0 1e87171",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/ec4f0f4e4dd1f7e84fce3be1f44f9fc49d285f9d/src/content/compat/bleak-faith-forsaken-windows.md"
+      }
+    },
     "PPSA22380": {
       "windows": {
         "slug": "poppy-playtime-chapter-3-windows",
@@ -4882,6 +4948,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/b4ec88ff735471470380383803a2a919daf96d9a/src/content/compat/terminator-2d-no-fate-windows.md"
       }
     },
+    "PPSA25972": {
+      "windows": {
+        "slug": "carx-street-windows",
+        "titleId": "PPSA25972",
+        "os": "windows",
+        "status": "logo",
+        "testedDate": "2026-11-25",
+        "testedVersion": "KytyPS5-2026-11-25-3057d08",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/8a316cc8c036b2663485dcc654e80c520b341482/src/content/compat/carx-street-windows.md"
+      }
+    },
     "PPSA26012": {
       "windows": {
         "slug": "abiotic-factor-windows",
@@ -4913,6 +4990,17 @@
         "testedDate": "2026-11-17",
         "testedVersion": "0.3.0 1e87171",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/bad6bd5cdfc1130b1ba90640819d3e7422fa52ec/src/content/compat/avowed-windows.md"
+      }
+    },
+    "PPSA26146": {
+      "windows": {
+        "slug": "everybody-s-golf-hot-shots-windows",
+        "titleId": "PPSA26145",
+        "os": "windows",
+        "status": "logo",
+        "testedDate": "2026-11-24",
+        "testedVersion": "v.0.3.0",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/5c65e7f0ad29fd0fb702254b7a5847e6ed7aff23/src/content/compat/everybody-s-golf-hot-shots-windows.md"
       }
     },
     "PPSA26223": {
@@ -5461,6 +5549,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/424e4acf41cc0b93b2d770e879c4107efe60a299/src/content/compat/invincible-vs-windows.md"
       }
     },
+    "PPSA30601": {
+      "windows": {
+        "slug": "resonsnce-a-plague-tale-legacy-windows",
+        "titleId": "PPSA30601",
+        "os": "windows",
+        "status": "logo",
+        "testedDate": "2026-11-18",
+        "testedVersion": "0.0.3 b7012cf",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/7fc3f765f5e41648909d3d704c55e8b1b34c8e51/src/content/compat/resonsnce-a-plague-tale-legacy-windows.md"
+      }
+    },
     "PPSA30630": {
       "windows": {
         "slug": "mlb-the-show-26-windows",
@@ -5540,13 +5639,13 @@
     },
     "PPSA31544": {
       "windows": {
-        "slug": "ppsa31544-final-fantasy-resonance-windows",
+        "slug": "final-fantasy-resonance-windows",
         "titleId": "PPSA31544",
         "os": "windows",
         "status": "in-game",
-        "testedDate": "2026-10-25",
-        "testedVersion": "KytyPS5-2026-10-24-906d255-Windows-x64",
-        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/78a21b253035a644927337afc35a24a27697d6b5/src/content/compat/ppsa31544-final-fantasy-resonance-windows.md"
+        "testedDate": "2026-11-24",
+        "testedVersion": "KytyPS5-2026-11-23-cc817b6-Windows-x64",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/cb6d5c0492c18a714aed4e9f094767c1d34b2a94/src/content/compat/final-fantasy-resonance-windows.md"
       }
     },
     "PPSA32193": {
