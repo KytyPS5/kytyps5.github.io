@@ -2,25 +2,23 @@
 title: "Ib"
 titleId: "PPSA17837"
 status: "in-game"
-testedVersion: "KytyPS5-2026-10-26-f90a8b1"
-testedDate: "2026-10-26"
+testedVersion: "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5"
+testedDate: "2026-12-07"
 os: "windows"
-hardware: "13th Gen Intel(R) Core(TM) i5-13420H / NVIDIA GeForce RTX 4060 Laptop GPU / 16 GB DDR5 / 8 GB VRAM"
-screenshots: ["https://github.com/user-attachments/assets/b712e877-f75b-425c-baf9-8397fe62a628","https://github.com/user-attachments/assets/2bc1e086-d683-4066-b02c-20c71f8a2e16","https://github.com/user-attachments/assets/4b637cde-e6c3-4459-a547-90e43c0fae69","https://github.com/user-attachments/assets/5c041eb2-b1b6-41a5-9dd3-2da325c0875f","https://github.com/user-attachments/assets/d3ba061f-b46a-4903-888c-997680edd3f6","https://github.com/user-attachments/assets/5c451252-507d-42b0-862d-9331e0910465"]
+hardware: "Intel 13th Gen Core i7-13700K / NVIDIA GeForce RTX 4070 Ti, driver 621.01 / 31.7 GB RAM / 11.7 GB VRAM"
+screenshots: ["https://github.com/user-attachments/assets/dc867770-05b1-420f-a10f-7a1d7756aae2","https://github.com/user-attachments/assets/99348e3d-1aa6-49de-b886-6113deb879f7","https://github.com/user-attachments/assets/20d1a2e8-a252-42b8-a3d7-87c2e9d026c1","https://github.com/user-attachments/assets/9ad24de7-e3e8-4724-842e-e0ddf77fb538"]
 ---
 
-The game runs perfectly. 
-- Stable FPS, Smooth Gameplay
+The game work quiet well. some times some freez. And strange log.
 
 ## Steps to reproduce
 
-1. Open Kyty PS5
-2. Run Ib
-3. Select "New Game" 
-4. Enjoy playing.
+1. Open KytyPS5.
+2. Boot the game.
+3.
 
 ## Expected behavior
 
-May experience a freeze after the initial starting cutscene (personal experience).
+No known issue
 
-> Source: [KytyPS5 issue #1921](https://github.com/KytyPS5/KytyPS5/issues/1921)
+> Source: [KytyPS5 issue #2710](https://github.com/KytyPS5/KytyPS5/issues/2710)
