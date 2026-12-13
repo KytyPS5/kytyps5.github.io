@@ -1,0 +1,54 @@
+---
+title: "Core Keeper"
+titleId: "PPSA19417"
+status: "in-game"
+testedVersion: "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5"
+testedDate: "2026-12-11"
+os: "windows"
+hardware: "Intel 13th Gen Core i7-13700K / NVIDIA GeForce RTX 4070 Ti, driver 621.01 / 31.7 GB RAM / 11.7 GB VRAM"
+---
+
+The game crash at the start of gameplay.
+
+Crash error:
+```
+--- Guest fault context ---
+thread: MainThread
+rax=0000000000000002 rbx=00000002ef2db1b0 rcx=0000000000000001 rdx=00000002ef2db540
+rsi=00000002ef1e05f8 rdi=0000004000000040 rbp=00000007efded970 rsp=00000007efded948
+r8 =00000002ef2db3b0 r9 =0000000000000000 r10=00000002ef2db1c0 r11=0000000000000008
+r12=0000000000000000 r13=0000000000000001 r14=000000000000001f r15=000000000000000d
+code (pc-48 .. pc+48, fault at byte 48):
+ 8d 04 42 4b 8d 1c 18 4f 8d 54 03 10 4d 89 f0 48
+ 8d 54 1a 10 49 c1 e0 04 4d 29 ca 4c 29 ca 48 8d
+ 14 ba 48 c1 e7 04 49 01 f8 48 8b 7d 98 4d 01 d0
+ 49 8b 3c f8 48 23 7d b0 46 8b 04 b2 41 29 c8 4c
+ 21 ef f3 48 0f b8 ff 41 01 f8 46 89 04 b2 49 39
+ c7 0f 85 4e ff ff ff 5b 41 5c 41 5d 41 5e 41 5f
+stack:
+  0000000000000001 000000022b737200 0000000000000000 00000002ef1e05f8
+  0000000000002407 00000007efdeda40 00000009901c42ec 00000002eb44b9f0
+  0000008000000080 0000000000000038 00000002ef1e08cc 00000002ef1e09ac
+  00000002e89240c0 0000000000002407 00000002e8924120 000000000001c000
+  0000000000000480 0000000000002407 0000000900000001 0000000000000001
+  00000002ef1e05f8 0000000000024070 0000000200000001 0000000000000004
+  0000000000000001 deadbeef00000007 000000022b737200 0000000141beb258
+  00000002cfa6fb58 0000000000002061 00000007efdeda50 00000007efdedac0
+--- Build ---
+Source build 3d78ece
+--- Error ---
+Unhandled host exception: type=1 code=3221225477 pc=0x00000009901c49ab access=1 address=0x00000202ef2db5b0
+ in D:\Progetti\KytyPS5\src\loader\runtimeLinker.cpp:702
+```
+
+## Steps to reproduce
+
+1. Open KytyPS5.
+2. Boot the game.
+3.
+
+## Expected behavior
+
+No crash.
+
+> Source: [KytyPS5 issue #2761](https://github.com/KytyPS5/KytyPS5/issues/2761)
