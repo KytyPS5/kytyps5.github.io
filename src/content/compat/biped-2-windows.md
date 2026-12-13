@@ -1,23 +1,24 @@
 ---
 title: "Biped 2"
 titleId: "PPSA23066"
-status: "logo"
-testedVersion: "KytyPS5-2026-10-19-0cad467"
-testedDate: "2026-10-19"
+status: "in-game"
+testedVersion: "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5"
+testedDate: "2026-12-10"
 os: "windows"
-hardware: "AMD Ryzen 7 7840hs / Nvidia RTX 4050 / 16GB DDR5 RAM/ 6GB GDDR6 VRAM"
-screenshots: ["https://github.com/user-attachments/assets/29d93832-6d7c-4099-9c37-4833906fff02","https://github.com/user-attachments/assets/01931194-d301-46c3-88a5-6b4c1b812807","https://github.com/user-attachments/assets/dffedcdb-df4b-44c2-8c3b-c00ffde45ae4"]
+hardware: "Intel 13th Gen Core i7-13700K / NVIDIA GeForce RTX 4070 Ti, driver 621.01 / 31.7 GB RAM / 11.7 GB VRAM"
+screenshots: ["https://github.com/user-attachments/assets/798a024a-1ce1-425b-92a4-8e0101956dd8","https://github.com/user-attachments/assets/ca1b641f-326a-43d0-86ba-b9174926ff09","https://github.com/user-attachments/assets/591d68f2-2ecd-4f65-a5b6-342642baede2"]
 ---
 
-after logos the screen stays black but frames count up. no audio
+The game work well!
 
 ## Steps to reproduce
 
-1. open kytyps5
-2. boot game
+1. Open KytyPS5.
+2. Boot the game.
+3.
 
 ## Expected behavior
 
-after logos the screen stays black but frames count up. no audio
+No known issue
 
-> Source: [KytyPS5 issue #1721](https://github.com/KytyPS5/KytyPS5/issues/1721)
+> Source: [KytyPS5 issue #2738](https://github.com/KytyPS5/KytyPS5/issues/2738)
