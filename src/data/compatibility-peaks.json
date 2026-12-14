@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "throughCommit": "b62f072cd9e797cf766ab4ea7a11fb6202ac90ba",
+  "throughCommit": "fd662295ff29319809785edb989156107fd68dc0",
   "games": {
     "PPSA01284": {
       "windows": {
@@ -505,6 +505,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/424e4acf41cc0b93b2d770e879c4107efe60a299/src/content/compat/death-stranding-director-s-cut-windows.md"
       }
     },
+    "PPSA01979": {
+      "windows": {
+        "slug": "sherlock-holmes-chapter-one-windows",
+        "titleId": "PPSA01978",
+        "os": "windows",
+        "status": "doesnt-boot",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/eab59dd76f6a811f7c3cc250414305b9c9c747a5/src/content/compat/sherlock-holmes-chapter-one-windows.md"
+      }
+    },
     "PPSA01981": {
       "windows": {
         "slug": "doom-eternal-2021-windows",
@@ -649,6 +660,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/3316bc558da8f585f3f6b315fcb38ba0e9260ba0/src/content/compat/dying-light-2-stay-human-windows.md"
       }
     },
+    "PPSA02304": {
+      "windows": {
+        "slug": "olliolli-world-windows",
+        "titleId": "PPSA02327",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-12",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/c91ecc6e6ac07248e3c4b9e9a3932f6cc9c78ea5/src/content/compat/olliolli-world-windows.md"
+      }
+    },
     "PPSA02342": {
       "windows": {
         "slug": "it-takes-two-windows",
@@ -702,6 +724,17 @@
         "testedDate": "2026-08-05",
         "testedVersion": "869329e",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/424e4acf41cc0b93b2d770e879c4107efe60a299/src/content/compat/crash-bandicoot-4-it-s-about-time-windows.md"
+      }
+    },
+    "PPSA02443": {
+      "windows": {
+        "slug": "diablo-ii-resurrected-windows",
+        "titleId": "PPSA03912",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-12",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/2d54eda2f714dd2e3fd4bf267f2c619e1527d16b/src/content/compat/diablo-ii-resurrected-windows.md"
       }
     },
     "PPSA02452": {
@@ -996,9 +1029,9 @@
         "titleId": "PPSA03131",
         "os": "windows",
         "status": "main-menu",
-        "testedDate": "2026-09-04",
-        "testedVersion": "KytyPS5-2026-09-03-c2189de",
-        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/9b5a38805754fdcc2706ca6f2a33b5967235738b/src/content/compat/sniper-ghost-warrior-contracts-2-windows.md"
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-1-g0d846dceb-dirty",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/ced0e7bc33a36e2f9135a9be8367ad90d5bacb2e/src/content/compat/sniper-ghost-warrior-contracts-2-windows.md"
       }
     },
     "PPSA03174": {
@@ -1685,6 +1718,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/d5e732758ce1f4f818a6e1f4e573d67cd42e41df/src/content/compat/breathedge-windows.md"
       }
     },
+    "PPSA04246": {
+      "windows": {
+        "slug": "heavenly-bodies-windows",
+        "titleId": "PPSA04246",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-08",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/fe33b8d7052bc670587b6cec1207fad315c17003/src/content/compat/heavenly-bodies-windows.md"
+      }
+    },
     "PPSA04248": {
       "linux": {
         "slug": "aeterna-noctis-linux",
@@ -1835,6 +1879,17 @@
         "testedDate": "2026-10-30",
         "testedVersion": "0.3.0 b65dd18",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/5f7b66c3bbfdc37d4ad5db966c7ba4c196248a77/src/content/compat/41-hours-windows.md"
+      }
+    },
+    "PPSA04591": {
+      "windows": {
+        "slug": "crisis-wing-windows",
+        "titleId": "PPSA04591",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/c57057265c7d93b063e130d520d1574620db8a78/src/content/compat/crisis-wing-windows.md"
       }
     },
     "PPSA04644": {
@@ -2143,6 +2198,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/919d35db1db56c77e2b18282cdfaf7a151ffc864/src/content/compat/bloodrayne-revamped-windows.md"
       }
     },
+    "PPSA05925": {
+      "windows": {
+        "slug": "anno-mutationem-windows",
+        "titleId": "PPSA05925",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f54402de177117d1b6ea978748dcc8814445efd0/src/content/compat/anno-mutationem-windows.md"
+      }
+    },
     "PPSA05972": {
       "windows": {
         "slug": "bloodrayne-2-revamped-windows",
@@ -2352,6 +2418,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/bc96a09e4cfe46571c913e65b623ad5eb12b8ddc/src/content/compat/lego-brawls-windows.md"
       }
     },
+    "PPSA06712": {
+      "windows": {
+        "slug": "justice-sucks-windows",
+        "titleId": "PPSA06712",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-12",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/0bc9bd6523d6af6d6175d9c6a51aa8b5edbd82fd/src/content/compat/justice-sucks-windows.md"
+      }
+    },
     "PPSA06734": {
       "windows": {
         "slug": "lego-builder-s-journey-windows",
@@ -2484,6 +2561,28 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/b2bbd4b351ec7beffee54e533146b1d5f31f691d/src/content/compat/road-of-death-windows.md"
       }
     },
+    "PPSA07290": {
+      "windows": {
+        "slug": "knightin-windows",
+        "titleId": "PPSA07290",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-10",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f8734c0d9a07b5c195673cd84b463fe69a4ac2ff/src/content/compat/knightin-windows.md"
+      }
+    },
+    "PPSA07325": {
+      "windows": {
+        "slug": "bloodwash-windows",
+        "titleId": "PPSA07325",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-08",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/5b193c975acff49b778827cac85a458ea3aaa58c/src/content/compat/bloodwash-windows.md"
+      }
+    },
     "PPSA07371": {
       "windows": {
         "slug": "disney-pixar-toy-story-2-buzz-lightyear-to-the-rescue-windows",
@@ -2581,6 +2680,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/2bfcdb6a33975992a2a9fa46f9079c8d559d7793/src/content/compat/pistol-whip-windows.md"
       }
     },
+    "PPSA07655": {
+      "windows": {
+        "slug": "the-grinch-christmas-adventures-windows",
+        "titleId": "PPSA07656",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/0088f6aa36ac573904809ed6571ef2f7f2b9e713/src/content/compat/the-grinch-christmas-adventures-windows.md"
+      }
+    },
     "PPSA07783": {
       "windows": {
         "slug": "star-wars-jedi-survivor-windows",
@@ -2647,6 +2757,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/da5639424126b31aecfb4a73afdfe056de2587b5/src/content/compat/medieval-dynasty-windows.md"
       }
     },
+    "PPSA07973": {
+      "windows": {
+        "slug": "white-day-a-labyrinth-named-school-windows",
+        "titleId": "PPSA07973",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5-dirty",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/5b4c765f7909d0af5f1770fdc332b017f0c99a7a/src/content/compat/white-day-a-labyrinth-named-school-windows.md"
+      }
+    },
     "PPSA08084": {
       "windows": {
         "slug": "dragon-ball-z-kakarot-windows",
@@ -2678,6 +2799,17 @@
         "testedDate": "2026-11-16",
         "testedVersion": "0.3.0 1e87171",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/dea310b49fd5df72b83347dc28bc3d0cf1e4ea6e/src/content/compat/asterigos-curse-of-the-stars-windows.md"
+      }
+    },
+    "PPSA08196": {
+      "windows": {
+        "slug": "do-not-open-windows",
+        "titleId": "PPSA08195",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-08",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/d43d2d0315a95761cad49115d416a57e947d34cd/src/content/compat/do-not-open-windows.md"
       }
     },
     "PPSA08240": {
@@ -2931,6 +3063,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/31964108ce7064b4067563274bee681714a7308d/src/content/compat/dredge-windows.md"
       }
     },
+    "PPSA09140": {
+      "windows": {
+        "slug": "the-rumble-fish-2-windows",
+        "titleId": "PPSA09141",
+        "os": "windows",
+        "status": "doesnt-boot",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/a61fa657623fcd19e3b4985b8629d0abfeac84c5/src/content/compat/the-rumble-fish-2-windows.md"
+      }
+    },
     "PPSA09162": {
       "windows": {
         "slug": "rez-infinite-windows",
@@ -3070,6 +3213,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/480842d7ef962690f15c4409e3c543b1ad7e0188/src/content/compat/horizon-call-of-the-mountain-windows.md"
       }
     },
+    "PPSA09566": {
+      "windows": {
+        "slug": "saturnalia-windows",
+        "titleId": "PPSA09566",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/8fd930d57597307ac4b8a89575c85b22f1e9dd8c/src/content/compat/saturnalia-windows.md"
+      }
+    },
     "PPSA09613": {
       "windows": {
         "slug": "graven-windows",
@@ -3079,6 +3233,28 @@
         "testedDate": "2026-08-07",
         "testedVersion": "769edf4",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/424e4acf41cc0b93b2d770e879c4107efe60a299/src/content/compat/graven-windows.md"
+      }
+    },
+    "PPSA09719": {
+      "windows": {
+        "slug": "mcpixel-3-windows",
+        "titleId": "PPSA09719",
+        "os": "windows",
+        "status": "main-menu",
+        "testedDate": "2026-12-08",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/7a6287e558cd0d3a93d5cf71892748b57e541b4c/src/content/compat/mcpixel-3-windows.md"
+      }
+    },
+    "PPSA09794": {
+      "windows": {
+        "slug": "oni-road-to-be-the-mightiest-oni-windows",
+        "titleId": "PPSA09794",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f327d74cd2bacbeccba72b649aa5e247ac0df0ee/src/content/compat/oni-road-to-be-the-mightiest-oni-windows.md"
       }
     },
     "PPSA09797": {
@@ -3343,15 +3519,26 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/be8843981aae11d02dd4b8c2e0ea660aeb9470d5/src/content/compat/007-first-light-1-018-000-windows.md"
       }
     },
+    "PPSA11545": {
+      "windows": {
+        "slug": "gord-windows",
+        "titleId": "PPSA11545",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/8891f3409525dd0b5ae90a6c5ffb7ce0b70b3f62/src/content/compat/gord-windows.md"
+      }
+    },
     "PPSA12362": {
       "windows": {
-        "slug": "transport-fever-2-windows",
+        "slug": "transport-fever-2-console-edition-windows",
         "titleId": "PPSA12361",
         "os": "windows",
-        "status": "doesnt-boot",
-        "testedDate": "2026-10-20",
-        "testedVersion": "KytyPS5-2026-10-20-1a053f9",
-        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/3cbb15f7b5090d132d51de3e520a33858dec5147/src/content/compat/transport-fever-2-windows.md"
+        "status": "main-menu",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/a7a59a99dac51b05f6a155bc82f39db2604c1e18/src/content/compat/transport-fever-2-console-edition-windows.md"
       }
     },
     "PPSA12503": {
@@ -3374,6 +3561,28 @@
         "testedDate": "2026-09-30",
         "testedVersion": "KytyPS5-2026-09-29-05057c9",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/c6a091fa5eea841b47541addf0769e6a65100b07/src/content/compat/hollow-knight-silksong-windows.md"
+      }
+    },
+    "PPSA12567": {
+      "windows": {
+        "slug": "cookie-cutter-windows",
+        "titleId": "PPSA12567",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-08",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/9661b0232f6c45130ea94b207582c5fdc418f325/src/content/compat/cookie-cutter-windows.md"
+      }
+    },
+    "PPSA13211": {
+      "windows": {
+        "slug": "little-kitty-big-city-windows",
+        "titleId": "PPSA13211",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/31a2a563c36a6de41e40395bffb24cf6fb9d319d/src/content/compat/little-kitty-big-city-windows.md"
       }
     },
     "PPSA13225": {
@@ -3462,6 +3671,17 @@
         "testedDate": "2026-09-09",
         "testedVersion": "d285efe",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/2fa55ae7a39dfb5b71d68277917a030ef3347f65/src/content/compat/afterimage-windows.md"
+      }
+    },
+    "PPSA14176": {
+      "windows": {
+        "slug": "taxi-life-a-city-driving-simulator-windows",
+        "titleId": "PPSA14176",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-1-g0d846dceb-dirty",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f83beb0b3cd1f1acaa79f4fbbf0597bfbc0bad06/src/content/compat/taxi-life-a-city-driving-simulator-windows.md"
       }
     },
     "PPSA14199": {
@@ -3682,6 +3902,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/e49fd3db40260bc028ecbc46761ae5ae1a07629e/src/content/compat/disney-epic-mickey-rebrush-linux.md"
       }
     },
+    "PPSA15686": {
+      "windows": {
+        "slug": "death-or-treat-windows",
+        "titleId": "PPSA15687",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/75b2cc4ea44ccb588aa5af48546f6611f9cda75a/src/content/compat/death-or-treat-windows.md"
+      }
+    },
     "PPSA15930": {
       "windows": {
         "slug": "bud-spencer-terence-hill-slaps-and-beans-2-windows",
@@ -3691,6 +3922,17 @@
         "testedDate": "2026-10-17",
         "testedVersion": "KytyPS5-2026-10-17-6aa3846",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/319d157dc8d56c04af81b34f3b8fdec953e1579f/src/content/compat/bud-spencer-terence-hill-slaps-and-beans-2-windows.md"
+      }
+    },
+    "PPSA16026": {
+      "windows": {
+        "slug": "project-nightmares-case-36-henrietta-kedward-windows",
+        "titleId": "PPSA16027",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5-dirty",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/a14bfdf60f2efe0d9f583f971a94cd481d473218/src/content/compat/project-nightmares-case-36-henrietta-kedward-windows.md"
       }
     },
     "PPSA16064": {
@@ -3883,10 +4125,10 @@
         "slug": "coral-island-windows",
         "titleId": "PPSA17226",
         "os": "windows",
-        "status": "main-menu",
-        "testedDate": "2026-10-19",
-        "testedVersion": "KytyPS5-2026-10-19-0cad467",
-        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/7967d3498b1ade7694abb4c29e65dbe0ba03b0a4/src/content/compat/coral-island-windows.md"
+        "status": "in-game",
+        "testedDate": "2026-12-10",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/d90ca0753c9301419698f6085f4cb6b4c4b970e4/src/content/compat/coral-island-windows.md"
       }
     },
     "PPSA17245": {
@@ -3966,15 +4208,37 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/173219a7aeef3687a4e500a0ad53d3e9773333e8/src/content/compat/dragon-quest-vii-reimagined-windows.md"
       }
     },
+    "PPSA17790": {
+      "windows": {
+        "slug": "no-son-of-mine-windows",
+        "titleId": "PPSA17791",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5-dirty",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/5bf08b0e7a090f4e13ad4a20477605367a4706c5/src/content/compat/no-son-of-mine-windows.md"
+      }
+    },
     "PPSA17837": {
       "windows": {
         "slug": "ib-windows",
         "titleId": "PPSA17837",
         "os": "windows",
         "status": "in-game",
-        "testedDate": "2026-10-26",
-        "testedVersion": "KytyPS5-2026-10-26-f90a8b1",
-        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/5b4a240e14dca44318cabac274160e1b24157f87/src/content/compat/ib-windows.md"
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/3aae599d3972685316cc0ce639c70e2b2aeab692/src/content/compat/ib-windows.md"
+      }
+    },
+    "PPSA17911": {
+      "windows": {
+        "slug": "way-of-the-hunter-2-windows",
+        "titleId": "PPSA17911",
+        "os": "windows",
+        "status": "main-menu",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/e9ce8aea288368a818b2149f4317e0780a6898ef/src/content/compat/way-of-the-hunter-2-windows.md"
       }
     },
     "PPSA18010": {
@@ -4063,6 +4327,17 @@
         "testedDate": "2026-08-25",
         "testedVersion": "KytyPS5-2026-08-25-7012634",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/b531f0d95dd53f0a610ca1b79f1f2dd11345c50b/src/content/compat/poppy-playtime-chapter-1-windows.md"
+      }
+    },
+    "PPSA18471": {
+      "windows": {
+        "slug": "tales-of-kenzera-zau-windows",
+        "titleId": "PPSA18471",
+        "os": "windows",
+        "status": "main-menu",
+        "testedDate": "2026-12-10",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/29691e36c75521420e260bb2810cec343b51505f/src/content/compat/tales-of-kenzera-zau-windows.md"
       }
     },
     "PPSA18571": {
@@ -4162,6 +4437,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/424e4acf41cc0b93b2d770e879c4107efe60a299/src/content/compat/juicy-realm-windows.md"
       }
     },
+    "PPSA19417": {
+      "windows": {
+        "slug": "core-keeper-windows",
+        "titleId": "PPSA19417",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/09f65bc4e09cc73d2cb67e18fd3ad510a4964fc8/src/content/compat/core-keeper-windows.md"
+      }
+    },
     "PPSA19445": {
       "windows": {
         "slug": "boti-byteland-overclocked-windows",
@@ -4206,6 +4492,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/8b5913dcc97eeb647c81e3a56d3877a8a31d1f42/src/content/compat/two-point-museum-windows.md"
       }
     },
+    "PPSA19779": {
+      "windows": {
+        "slug": "anglerfish-windows",
+        "titleId": "PPSA19779",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/fd662295ff29319809785edb989156107fd68dc0/src/content/compat/anglerfish-windows.md"
+      }
+    },
     "PPSA19942": {
       "windows": {
         "slug": "big-helmet-heroes-windows",
@@ -4239,6 +4536,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/8024459bd54a49809494c6187768b8521f902b41/src/content/compat/worms-armageddon-anniversary-edition-windows.md"
       }
     },
+    "PPSA20141": {
+      "windows": {
+        "slug": "survival-fountain-of-youth-windows",
+        "titleId": "PPSA20142",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/8c1f9abc9dc2aa7509724c86dccf4c6c18e48be3/src/content/compat/survival-fountain-of-youth-windows.md"
+      }
+    },
     "PPSA20313": {
       "windows": {
         "slug": "besiege-windows",
@@ -4248,6 +4556,17 @@
         "testedDate": "2026-11-07",
         "testedVersion": "KytyPS5-2026-11-07-589bd14",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/a27f292c392f0beca244f2d219a3956c30425f7e/src/content/compat/besiege-windows.md"
+      }
+    },
+    "PPSA20400": {
+      "windows": {
+        "slug": "bigfoot-s-journey-windows",
+        "titleId": "PPSA20400",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-08",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/5b23d6e6c6e65f3044094c4091d9562c920035fc/src/content/compat/bigfoot-s-journey-windows.md"
       }
     },
     "PPSA20422": {
@@ -4270,6 +4589,28 @@
         "testedDate": "2026-10-16",
         "testedVersion": "works since begining",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/538182df04d3acb35fc273290e7c25893709cb23/src/content/compat/metal-slug-tactics-windows.md"
+      }
+    },
+    "PPSA20648": {
+      "windows": {
+        "slug": "bit-trip-rerunner-windows",
+        "titleId": "PPSA20648",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/155d7e0ed24fd9cabac2533c2f88eed874f082dd/src/content/compat/bit-trip-rerunner-windows.md"
+      }
+    },
+    "PPSA20773": {
+      "windows": {
+        "slug": "wingspan-windows",
+        "titleId": "PPSA20773",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/8728b6dc7cb5381b9a2c48cfd4392328dc138cae/src/content/compat/wingspan-windows.md"
       }
     },
     "PPSA20798": {
@@ -4305,6 +4646,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/199937076ee0467e11885bf5134245aa66866043/src/content/compat/potionomics-masterwork-edition-windows.md"
       }
     },
+    "PPSA21015": {
+      "windows": {
+        "slug": "dollhouse-behind-the-broken-mirror-windows",
+        "titleId": "PPSA21015",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/a0e1b42a93bb9dbe08e408b64418070defe5abad/src/content/compat/dollhouse-behind-the-broken-mirror-windows.md"
+      }
+    },
     "PPSA21159": {
       "linux": {
         "slug": "silent-hill-f-linux",
@@ -4328,12 +4680,12 @@
     "PPSA21296": {
       "windows": {
         "slug": "withering-rooms-windows",
-        "titleId": "PPSA21297",
+        "titleId": "PPSA21296",
         "os": "windows",
         "status": "in-game",
-        "testedDate": "2026-09-08",
-        "testedVersion": "d285efe",
-        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/04c69e90c13afc0e903e0339ca2e39534aad8cbd/src/content/compat/withering-rooms-windows.md"
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/e5fc160a1562a4ad276e9dab74cc6f6fac202ef4/src/content/compat/withering-rooms-windows.md"
       }
     },
     "PPSA21401": {
@@ -4486,6 +4838,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f83465bfe8209d7aec193503b96e1f8f0e9e2577/src/content/compat/inazuma-eleven-victory-road-windows.md"
       }
     },
+    "PPSA22240": {
+      "windows": {
+        "slug": "scholar-s-mate-windows",
+        "titleId": "PPSA25391",
+        "os": "windows",
+        "status": "doesnt-boot",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/cd59ea5e3bc230f4032db0c6d5e336520d9b589e/src/content/compat/scholar-s-mate-windows.md"
+      }
+    },
     "PPSA22298": {
       "windows": {
         "slug": "bleak-faith-forsaken-windows",
@@ -4517,6 +4880,17 @@
         "testedDate": "2026-10-27",
         "testedVersion": "KytyPS5-2026-10-27-ffc8137 (0.3.0)",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/25160548a5cf011baa78bdd024a5b0ae928e4a29/src/content/compat/hot-wheels-infinite-rush-linux.md"
+      }
+    },
+    "PPSA22518": {
+      "windows": {
+        "slug": "shovel-knight-dig-windows",
+        "titleId": "PPSA22518",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/045c9d58fb2f96a66b121e81987cf3f7dc02fdcd/src/content/compat/shovel-knight-dig-windows.md"
       }
     },
     "PPSA22548": {
@@ -4612,10 +4986,10 @@
         "slug": "biped-2-windows",
         "titleId": "PPSA23066",
         "os": "windows",
-        "status": "logo",
-        "testedDate": "2026-10-19",
-        "testedVersion": "KytyPS5-2026-10-19-0cad467",
-        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/5181a7bfc323043f594682517635cdebe1bd6bb6/src/content/compat/biped-2-windows.md"
+        "status": "in-game",
+        "testedDate": "2026-12-10",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/0471d5dca39da6c54ca2f5559e0a2e15f570faf0/src/content/compat/biped-2-windows.md"
       }
     },
     "PPSA23082": {
@@ -4717,6 +5091,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/422fa9fd51b89da730b3106695041f5095060425/src/content/compat/lego-voyagers-linux.md"
       }
     },
+    "PPSA23845": {
+      "windows": {
+        "slug": "azura-s-crystals-windows",
+        "titleId": "PPSA23845",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f2fe4893d62b302ad21419595e5bbbd79185a0c0/src/content/compat/azura-s-crystals-windows.md"
+      }
+    },
     "PPSA23885": {
       "windows": {
         "slug": "little-big-adventure-twinsen-s-quest-windows",
@@ -4737,6 +5122,17 @@
         "testedDate": "2026-11-03",
         "testedVersion": "0.3.0 dfec14a",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/c9a9cdd54705151b048f558688c5d9854b1f2e44/src/content/compat/cronos-the-new-dawn-windows.md"
+      }
+    },
+    "PPSA24148": {
+      "windows": {
+        "slug": "puppet-house-windows",
+        "titleId": "PPSA24148",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/8f08b6971dc944b35dd78973351d931f18f3c166/src/content/compat/puppet-house-windows.md"
       }
     },
     "PPSA24156": {
@@ -4849,6 +5245,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/68cc7c500e26681e86b7567d06fd98b9d89cc3d5/src/content/compat/poppy-playtime-chapter-4-windows.md"
       }
     },
+    "PPSA25211": {
+      "windows": {
+        "slug": "retrorealms-windows",
+        "titleId": "PPSA25212",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/1b6954734a0da0d7c18d9237d94e5ba9c6f3d8d7/src/content/compat/retrorealms-windows.md"
+      }
+    },
     "PPSA25256": {
       "linux": {
         "slug": "carmen-sandiego-linux",
@@ -4902,6 +5309,17 @@
         "testedDate": "2026-09-09",
         "testedVersion": "2026-09-08-d285efe",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f09cde077be08f6768f68ecd69e87e037c3f33a3/src/content/compat/teenage-mutant-ninja-turtles-splintered-fate-windows.md"
+      }
+    },
+    "PPSA25595": {
+      "windows": {
+        "slug": "noctuary-windows",
+        "titleId": "PPSA25595",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-12",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/ff042188be5ed07340faba6df571c5a2242707cf/src/content/compat/noctuary-windows.md"
       }
     },
     "PPSA25646": {
@@ -5054,6 +5472,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/8367652fe6adc6126841e8f5a1a6f9a6530cfb9f/src/content/compat/ghost-of-y-tei-macos.md"
       }
     },
+    "PPSA26363": {
+      "windows": {
+        "slug": "terrifier-the-artcade-game-windows",
+        "titleId": "PPSA26362",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-08",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/b343345113cd33e6d54996a157418eb389d3406d/src/content/compat/terrifier-the-artcade-game-windows.md"
+      }
+    },
     "PPSA26412": {
       "linux": {
         "slug": "r-type-delta-hd-boosted-linux",
@@ -5120,6 +5549,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/127343159d70fdb90840098464f6f83027139b00/src/content/compat/spongebob-squarepants-titans-of-the-tide-windows.md"
       }
     },
+    "PPSA26919": {
+      "windows": {
+        "slug": "anime-girls-sun-of-a-beach-windows",
+        "titleId": "PPSA26919",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-08",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/3a5aa2d6c627f630a846ee233f3c99037da44ef0/src/content/compat/anime-girls-sun-of-a-beach-windows.md"
+      }
+    },
     "PPSA26923": {
       "windows": {
         "slug": "nice-day-for-fishing-windows",
@@ -5131,6 +5571,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/6f633db911ac66bf2d8d959143ea441fc4fe1bc3/src/content/compat/nice-day-for-fishing-windows.md"
       }
     },
+    "PPSA27013": {
+      "windows": {
+        "slug": "chromagun-2-dye-hard-windows",
+        "titleId": "PPSA27013",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/b7b226d0fd9637ff561ef28c4f15d91c4dfc4d8d/src/content/compat/chromagun-2-dye-hard-windows.md"
+      }
+    },
     "PPSA27023": {
       "windows": {
         "slug": "ace-combat-8-wings-of-theve-windows",
@@ -5140,6 +5591,39 @@
         "testedDate": "2026-10-09",
         "testedVersion": "7b9997b",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/ea4e5cbd8e4656cb7a137bd9a27d0cf3e27272c3/src/content/compat/ace-combat-8-wings-of-theve-windows.md"
+      }
+    },
+    "PPSA27038": {
+      "windows": {
+        "slug": "monument-valley-windows",
+        "titleId": "PPSA27038",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/0b9f8b1d1edf57e78098b47d998185df44d9d8ef/src/content/compat/monument-valley-windows.md"
+      }
+    },
+    "PPSA27039": {
+      "windows": {
+        "slug": "monument-valley-2-windows",
+        "titleId": "PPSA27039",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/b6503725566aca7c61289c8806160978d341e9d3/src/content/compat/monument-valley-2-windows.md"
+      }
+    },
+    "PPSA27188": {
+      "windows": {
+        "slug": "paw-patrol-rescue-wheels-championship-windows",
+        "titleId": "PPSA27188",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/0fd4ffd8156d8d90d029762b1bbdea1d48e69890/src/content/compat/paw-patrol-rescue-wheels-championship-windows.md"
       }
     },
     "PPSA27335": {
@@ -5208,6 +5692,28 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/21e4ef6adc4623cac6175b2fa4918a4db212b314/src/content/compat/onimusha-way-of-the-sword-windows.md"
       }
     },
+    "PPSA27840": {
+      "windows": {
+        "slug": "wonderboy-asha-in-monster-world-windows",
+        "titleId": "PPSA27841",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/c9b561cc4ccb7708113e3d0fa00c48866efe6201/src/content/compat/wonderboy-asha-in-monster-world-windows.md"
+      }
+    },
+    "PPSA27946": {
+      "windows": {
+        "slug": "mado-monogatari-fia-and-the-wondrous-academy-windows",
+        "titleId": "PPSA27946",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/80aaf64a71d341c433244f266127c8aea1681973/src/content/compat/mado-monogatari-fia-and-the-wondrous-academy-windows.md"
+      }
+    },
     "PPSA27950": {
       "windows": {
         "slug": "golfing-over-it-with-alva-majo-windows",
@@ -5239,6 +5745,17 @@
         "testedDate": "2026-10-04",
         "testedVersion": "v0.3.0, f53e5d2",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/70a6833900b8348c934f8213ae7cb3dc8f5dbca2/src/content/compat/ninja-gaiden-ragebound-windows.md"
+      }
+    },
+    "PPSA28010": {
+      "windows": {
+        "slug": "dead-of-darkness-windows",
+        "titleId": "PPSA28010",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-08",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/04b8c53ecde91e01127024370d6a30e5bf823955/src/content/compat/dead-of-darkness-windows.md"
       }
     },
     "PPSA28068": {
@@ -5318,6 +5835,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f02efb983fbc0ba9fcb539dcdc4a600dedb24b18/src/content/compat/star-wars-galactic-racer-windows.md"
       }
     },
+    "PPSA28456": {
+      "windows": {
+        "slug": "pinchcliffe-grand-prix-anniversary-edition-windows",
+        "titleId": "PPSA28456",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/200769c4955cc3409c9c91dfaddad1c40975fd8c/src/content/compat/pinchcliffe-grand-prix-anniversary-edition-windows.md"
+      }
+    },
     "PPSA28465": {
       "windows": {
         "slug": "trails-in-the-sky-first-chapter-windows",
@@ -5340,6 +5868,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/44bc637c770683ac3c5a6358e1ff73e49cf950eb/src/content/compat/pure-pool-pro-windows.md"
       }
     },
+    "PPSA28511": {
+      "windows": {
+        "slug": "out-of-sight-windows",
+        "titleId": "PPSA28511",
+        "os": "windows",
+        "status": "main-menu",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/20eb8c46a1822103516d7e861a2125bd0125cda4/src/content/compat/out-of-sight-windows.md"
+      }
+    },
     "PPSA28542": {
       "windows": {
         "slug": "gex-trilogy-windows",
@@ -5349,6 +5888,28 @@
         "testedDate": "2026-07-20",
         "testedVersion": "Latest",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/424e4acf41cc0b93b2d770e879c4107efe60a299/src/content/compat/gex-trilogy-windows.md"
+      }
+    },
+    "PPSA28664": {
+      "windows": {
+        "slug": "sudden-strike-5-windows",
+        "titleId": "PPSA34619",
+        "os": "windows",
+        "status": "main-menu",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/512c03ba238a25ca7bf8c848675212926927d432/src/content/compat/sudden-strike-5-windows.md"
+      }
+    },
+    "PPSA28676": {
+      "windows": {
+        "slug": "paw-patrol-dino-world-windows",
+        "titleId": "PPSA28676",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/c0758bf84480bfeacdf9272d45f05f64cd7d6fc1/src/content/compat/paw-patrol-dino-world-windows.md"
       }
     },
     "PPSA28824": {
@@ -5371,6 +5932,17 @@
         "testedDate": "2026-08-19",
         "testedVersion": "0.2.2 (KytyPS5-2026-08-18-7e42513)",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/543866e0a32975c73f265186bcb68adfd5cefdfb/src/content/compat/totally-reliable-delivery-service-windows.md"
+      }
+    },
+    "PPSA28915": {
+      "windows": {
+        "slug": "monument-valley-3-windows",
+        "titleId": "PPSA28915",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/19f468df0d875e828aca89329ee4f22cca29bd62/src/content/compat/monument-valley-3-windows.md"
       }
     },
     "PPSA28997": {
@@ -5404,6 +5976,17 @@
         "testedDate": "2026-09-18",
         "testedVersion": "KytyPS5-2026-09-18-5b7d334-Windows-x64",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f8c5330fb83214f52d6c392199cabfba88a91426/src/content/compat/lego-party-windows.md"
+      }
+    },
+    "PPSA29326": {
+      "windows": {
+        "slug": "wizmans-world-re-try-windows",
+        "titleId": "PPSA29326",
+        "os": "windows",
+        "status": "main-menu",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/a2a39eb9e899e047945c5455d630ca5682a34b5d/src/content/compat/wizmans-world-re-try-windows.md"
       }
     },
     "PPSA29343": {
@@ -5494,6 +6077,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/7e99dddfac41ee878227fadeaa9bab90099ae158/src/content/compat/fast-and-furious-arcade-edition-windows.md"
       }
     },
+    "PPSA30376": {
+      "windows": {
+        "slug": "gloomy-eyes-windows",
+        "titleId": "PPSA30376",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/3e73c4575ef0365714458ee071983bdb5990daa8/src/content/compat/gloomy-eyes-windows.md"
+      }
+    },
     "PPSA30390": {
       "windows": {
         "slug": "alien-rogue-incursion-evolved-edition-windows",
@@ -5571,6 +6165,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/17c238523270d1f25fa56315837c0f0c27aea21c/src/content/compat/mlb-the-show-26-windows.md"
       }
     },
+    "PPSA30658": {
+      "windows": {
+        "slug": "the-long-dark-windows",
+        "titleId": "PPSA30659",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/19cc7336ae6cae0068e835ecba3f8ed06c7611d1/src/content/compat/the-long-dark-windows.md"
+      }
+    },
     "PPSA30703": {
       "windows": {
         "slug": "vampire-crawlers-windows",
@@ -5615,6 +6220,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/91e056c391a444d641696df9b589b381fb7c81f3/src/content/compat/mxgp-26-the-official-game-windows.md"
       }
     },
+    "PPSA31124": {
+      "windows": {
+        "slug": "the-axis-unseen-windows",
+        "titleId": "PPSA31124",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-11",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/15e6a30c86e8a5d602cd3aafda82ac6cc881cdf5/src/content/compat/the-axis-unseen-windows.md"
+      }
+    },
     "PPSA31291": {
       "windows": {
         "slug": "tekken-3-windows",
@@ -5648,6 +6264,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/cb6d5c0492c18a714aed4e9f094767c1d34b2a94/src/content/compat/final-fantasy-resonance-windows.md"
       }
     },
+    "PPSA32175": {
+      "windows": {
+        "slug": "godbreakers-windows",
+        "titleId": "PPSA32175",
+        "os": "windows",
+        "status": "main-menu",
+        "testedDate": "2026-12-12",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/e27f37d728cfdd1869f6c5e877162e1ecdba676a/src/content/compat/godbreakers-windows.md"
+      }
+    },
     "PPSA32193": {
       "windows": {
         "slug": "the-adventures-of-elliot-the-millennium-tales-windows",
@@ -5668,6 +6295,17 @@
         "testedDate": "2026-10-07",
         "testedVersion": "KytyPS5-2026-10-07-e7cfe5a",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/a3c5e9fd3623b210265ea9ae246a97d531f1d929/src/content/compat/tokyo-xtreme-racer-windows.md"
+      }
+    },
+    "PPSA32313": {
+      "windows": {
+        "slug": "project-songbird-windows",
+        "titleId": "PPSA32313",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-12",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/c94252e19585301f1de777a9deed233186e80d23/src/content/compat/project-songbird-windows.md"
       }
     },
     "PPSA32393": {
@@ -5701,6 +6339,28 @@
         "testedDate": "2026-11-13",
         "testedVersion": "KytyPS5-2026-11-12-58ca8d1",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/acf9043507eb2d382c9e619ea998036698af89e5/src/content/compat/abyssus-windows.md"
+      }
+    },
+    "PPSA32603": {
+      "windows": {
+        "slug": "the-9th-charnel-windows",
+        "titleId": "PPSA32603",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-12",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/4fcf19349a2e0bacaddd89d5cab0b53e2964b09c/src/content/compat/the-9th-charnel-windows.md"
+      }
+    },
+    "PPSA32745": {
+      "windows": {
+        "slug": "incantation-windows",
+        "titleId": "PPSA32745",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-12",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/f0c5a1550608750512e03e8b760d6e52157944cc/src/content/compat/incantation-windows.md"
       }
     },
     "PPSA32802": {
@@ -5802,6 +6462,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/8f6922c44e307990766d5d7ac6f55b39b1ffcede/src/content/compat/ea-sports-fc-27-windows.md"
       }
     },
+    "PPSA34056": {
+      "windows": {
+        "slug": "rayman-legends-retold-windows",
+        "titleId": "PPSA34056",
+        "os": "windows",
+        "status": "doesnt-boot",
+        "testedDate": "2026-12-09",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/3bce32c705f9c386ab43e92248e94a765b046639/src/content/compat/rayman-legends-retold-windows.md"
+      }
+    },
     "PPSA34063": {
       "windows": {
         "slug": "nhl-27-windows",
@@ -5811,6 +6482,17 @@
         "testedDate": "2026-10-25",
         "testedVersion": "0.3.0 git = 83f8bfd 2026.10.25",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/dd7b69565a7769f0994e9ab43a34d1e85c740a49/src/content/compat/nhl-27-windows.md"
+      }
+    },
+    "PPSA34175": {
+      "windows": {
+        "slug": "portrait-of-a-torn-windows",
+        "titleId": "PPSA34175",
+        "os": "windows",
+        "status": "doesnt-boot",
+        "testedDate": "2026-12-12",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/e99aa91335384f254c5c86bfdaa1404df1e6f1f0/src/content/compat/portrait-of-a-torn-windows.md"
       }
     },
     "PPSA34299": {
@@ -5921,6 +6603,17 @@
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/de0a81f5f6b12aca72b703a4ed3deac9cdddfe6a/src/content/compat/castlevania-belmont-s-curse-windows.md"
       }
     },
+    "PPSA35411": {
+      "windows": {
+        "slug": "the-alighieri-circle-dante-s-bloodline-windows",
+        "titleId": "PPSA35411",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-12",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/3447079bcfb5dfe6900a3fce0f30431084ee9b9a/src/content/compat/the-alighieri-circle-dante-s-bloodline-windows.md"
+      }
+    },
     "PPSA35943": {
       "windows": {
         "slug": "graveyard-keeper-2-windows",
@@ -5941,6 +6634,17 @@
         "testedDate": "2026-11-07",
         "testedVersion": "KytyPS5-2026-11-07-589bd14",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/8e54d215d9562e25d0fb8e00c68af2b774928d5d/src/content/compat/hades-ii-windows.md"
+      }
+    },
+    "PPSA36257": {
+      "windows": {
+        "slug": "luna-abyss-windows",
+        "titleId": "PPSA36257",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-12",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/0b034f6d469fe445dbae5117f52857a759f093d7/src/content/compat/luna-abyss-windows.md"
       }
     },
     "PPSA36301": {
@@ -6007,6 +6711,17 @@
         "testedDate": "2026-10-07",
         "testedVersion": "KytyPS5-2026-10-07-d2413fc",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/0ce22d8f9a0a50264acd8be2a90bda49fb183dda/src/content/compat/the-walking-dead-streets-of-survival-windows.md"
+      }
+    },
+    "PPSA99305": {
+      "windows": {
+        "slug": "gh5-recomp-ps5-windows",
+        "titleId": "PPSA99305",
+        "os": "windows",
+        "status": "logo",
+        "testedDate": "2026-12-08",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/0826a28a70b80cdfcbc4ccafacdfb1dbe71b87a5/src/content/compat/gh5-recomp-ps5-windows.md"
       }
     }
   }
