@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "throughCommit": "fd662295ff29319809785edb989156107fd68dc0",
+  "throughCommit": "741fc5efabe3a4aac8bb3a1e5707e344f28676c9",
   "games": {
     "PPSA01284": {
       "windows": {
@@ -3988,6 +3988,17 @@
         "testedDate": "2026-09-13",
         "testedVersion": "KytyPS5-2026-09-12-d3d7bd3",
         "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/e50721f9bea0e7a7ccd424612c2467faebb302dc/src/content/compat/red-matter-windows.md"
+      }
+    },
+    "PPSA16612": {
+      "windows": {
+        "slug": "burnhouse-lane-windows",
+        "titleId": "PPSA16612",
+        "os": "windows",
+        "status": "in-game",
+        "testedDate": "2026-12-07",
+        "testedVersion": "KytyPS5-2026-12-04-d3e3251-4-g3d78ecec5",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/741fc5efabe3a4aac8bb3a1e5707e344f28676c9/src/content/compat/burnhouse-lane-windows.md"
       }
     },
     "PPSA16617": {
