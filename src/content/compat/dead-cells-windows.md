@@ -2,34 +2,21 @@
 title: "Dead Cells"
 titleId: "PPSA15552"
 status: "in-game"
-testedVersion: "v0.3.0"
-testedDate: "2026-10-13"
+testedVersion: "0.3.0"
+testedDate: "2026-12-17"
 os: "windows"
-hardware: "Ryzen 7 5800xt / Asus TUF RTX 3080 OC Edition 10 GB / 32 GB DDR4 RAM/10 GB VRAM"
-screenshots: ["https://github.com/user-attachments/assets/72862451-c4bd-4765-811d-4bee6582cdd4"]
+hardware: "AMD Ryzen 7 5700 / AMD Radeon RX 9060 XT (16 GB) / 32gb ddr4, 16gb"
+screenshots: ["https://github.com/user-attachments/assets/c9b2d0ee-41ab-497b-9a91-527059f22d80"]
 ---
 
-Game runs properly sometimes crashes but very rarely. I played through whole first level at a stready 60 fps with no stutters or crashes.
+Gets in game, works for a few seconds then freezes.  Restart the game and it gets a few seconds further along
 
 ## Steps to reproduce
 
-1. Open KytyPs5
-2. Open Dead Cells
-3. Choose settings and difficulty
-4. Play
-5. Shouldn't crash (Crashes on occasion)
+Boot game, go into game after the menu
 
 ## Expected behavior
 
-Wont crash (Game will run as intended)
+Should continue
 
-## Last working build / first broken build
-
-Works in v0.3.0 not sure about older versions
-
-## Extra notes
-
-Vblank Frequency: 60
-Resolution: 720p (Works fine with higher resolutions but crashes happen more often)
-
-> Source: [KytyPS5 issue #1493](https://github.com/KytyPS5/KytyPS5/issues/1493)
+> Source: [KytyPS5 issue #2869](https://github.com/KytyPS5/KytyPS5/issues/2869)
