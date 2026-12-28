@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "throughCommit": "741fc5efabe3a4aac8bb3a1e5707e344f28676c9",
+  "throughCommit": "fbe8d41ffb62013e69350c414bbb5230f4563acd",
   "games": {
     "PPSA01284": {
       "windows": {
@@ -3864,9 +3864,9 @@
         "titleId": "PPSA15552",
         "os": "windows",
         "status": "in-game",
-        "testedDate": "2026-10-13",
-        "testedVersion": "v0.3.0",
-        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/1d8a9582247a6bb6389f69c4a0dce419e097f3cf/src/content/compat/dead-cells-windows.md"
+        "testedDate": "2026-12-17",
+        "testedVersion": "0.3.0",
+        "recordUrl": "https://github.com/KytyPS5/kytyps5.github.io/blob/fbe8d41ffb62013e69350c414bbb5230f4563acd/src/content/compat/dead-cells-windows.md"
       }
     },
     "PPSA15573": {
